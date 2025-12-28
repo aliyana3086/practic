@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table</title>
+  </head>
+  <body>
+    <h1>HTML Table</h1>
+    <table border="3">
+      <thead>
+        <tr>
+          <th>S no.</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Contact</th>
+          <th>Course</th>
+          <th>Fees</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>A</td>
+          <td>a@gmail.com</td>
+          <td>111</td>
+          <td>web</td>
+          <td>2500</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>B</td>
+          <td>b@gmail.com</td>
+          <td>222</td>
+          <td>Graphic</td>
+          <td>2500</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>c</td>
+          <td>c@gmail.com</td>
+          <td>333</td>
+          <td>Digital Markiting</td>
+          <td>2500</td>
+        </tr>
+        <tr>
+          <td colspan="5">Total 3 Students</td>
+          <td>Total Fees 7500</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <hr />
+    <table border="3">
+      <tr>
+        <td>Column 1</td>
+        <td>Column 2</td>
+        <td>Column 3</td>
+      </tr>
+      <tr>
+        <td rowspan="2">Row 1 Cell 1</td>
+        <td>Row 1 Cell 2</td>
+        <td>Row 1 Cell 3</td>
+      </tr>
+      <tr>
+        <td>Row 2 Cell 2</td>
+        <td>Row 2 Cell 3</td>
+      </tr>
+      <tr>
+        <td colspan="3">Row 3 Cell 1</td>
+      </tr>
+    </table>
+
+    <hr />
+
+    <table border="3">
+      <tr>
+        <th rowspan="3">Day</th>
+        <th colspan="3">Seminar</th>
+      </tr>
+      <tr>
+        <th colspan="2">Schedule</th>
+        <th rowspan="2">Topic</th>
+      </tr>
+      <tr>
+        <th>Begin</th>
+        <th>End</th>
+      </tr>
+      <tr>
+        <td rowspan="2">Monday</td>
+        <td rowspan="2">8:00am</td>
+        <td rowspan="2">5:00pm</td>
+        <td>Introduction to XML</td>
+      </tr>
+      <tr>
+        <td>Validaty</td>
+      </tr>
+      <tr>
+        <td rowspan="3">Tuesday</td>
+        <td>8:00am</td>
+        <td>11:00am</td>
+        <td>Xpath</td>
+      </tr>
+      <tr>
+        <td>11:00am</td>
+        <td>2:00pm</td>
+        <td rowspan="2">XSL Transformation</td>
+      </tr>
+      <tr>
+        <td>2:00pm</td>
+        <td>5:00pm</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>8:00am</td>
+        <td>12:00pm</td>
+        <td>XSL Formatting Object</td>
+      </tr>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,271 @@
+* {
+  padding: 0%;
+  margin: 0%;
+}
+.header {
+  padding: 20px;
+  margin: 0%;
+  background-color: #000000;
+  border: none;
+}
+.headerheading1 {
+  display: inline-block;
+  text-align: right;
+  font-size: 1.5em;
+  font-weight: 400;
+  color: white;
+  color: #83bd40;
+}
+.header-div {
+  text-align: right;
+  display: inline-block;
+  margin-left: 68%;
+}
+.button1 {
+  border: none;
+  display: inline-block;
+  padding: 1em;
+  background: #000000;
+  font-size: 1em;
+  color: white;
+  text-align: center;
+}
+.button2 {
+  border: none;
+  display: inline-block;
+  padding: 1em;
+  background: #000000;
+  font-size: 1em;
+  color: white;
+  text-align: right;
+}
+.button3 {
+  border: none;
+  display: inline-block;
+  padding: 1em;
+  background: #000000;
+  color: white;
+  font-size: 1em;
+  text-align: right;
+}
+.button4 {
+  border: none;
+  display: inline-block;
+  padding: 1em;
+  background: #000000;
+  color: white;
+  font-size: 1em;
+  text-align: right;
+}
+.body1 {
+  text-align: center;
+  margin: 0%;
+  padding: 320px;
+  background-size: 100%;
+  background-color: rgb(0, 0, 0);
+  background-image: url(https://www.shutterstock.com/image-photo/sunset-aerial-view-empire-state-600nw-2407889519.jpg);
+  background-blend-mode: lighten;
+  background-repeat: no-repeat;
+  background-position: cover;
+  font-weight: 900;
+  color: white;
+}
+.para1 {
+  font-size: 4em;
+  margin-bottom: 10px;
+}
+.paragraph {
+  font-size: medium;
+  margin-bottom: 10px;
+}
+.Mainbutton {
+  background: #83bd40;
+  color: white;
+  margin-top: 10px;
+  padding: 0.2em 2em;
+  text-align: center;
+  font-size: medium;
+  border: none;
+}
+.body2 {
+  margin: 0%;
+  padding: 40px;
+  background-color: rgb(255, 255, 255);
+}
+.sec2para-heading {
+  text-align: center;
+  color: #83bd40;
+  font-weight: 800;
+  font-size: 4em;
+  margin: 0%;
+}
+.body-div1 {
+  display: inline-block;
+  text-align: left;
+  margin: 5px;
+}
+.img-logo1 {
+  width: 40px;
+  height: 40px;
+  padding: 0%;
+}
+.body-banking {
+  text-align: left;
+  font-weight: 900;
+  font-family: sans-serif;
+}
+.body-div2 {
+  display: inline-block;
+  text-align: center;
+  margin: 5px;
+}
+.img-logo2 {
+  display: block;
+  margin: 0;
+  width: 50px;
+  height: 50px;
+  padding: 0%;
+}
+.body-management {
+  text-align: left;
+  font-weight: 900;
+  font-family: sans-serif;
+}
+.body-div3 {
+  display: inline-block;
+  text-align: right;
+  margin: 4px;
+}
+.img-logo3 {
+  display: block;
+  margin: 0;
+  width: 50px;
+  height: 50px;
+  padding: 0%;
+}
+.body-tax {
+  text-align: left;
+  font-weight: 900;
+  font-family: sans-serif;
+}
+.body-banking-para {
+  text-align: left;
+  padding: 0.4%;
+}
+.body-management-para {
+  text-align: left;
+  padding: 0.4%;
+}
+.body-tax-para {
+  text-align: left;
+  padding: 0.4%;
+}
+.section-3 {
+  display: inline-flex;
+  margin: 0%;
+}
+.div-1-image-bodysection3 {
+  display: flexbox;
+}
+.data-div-bodysection3 {
+  display: flexbox;
+  background-color: black;
+  color: white;
+  text-align: justify;
+  border-style: outset;
+  border-width: 1px;
+  border-color: black;
+}
+.p1 {
+  color: #83bd40;
+  text-align: left;
+  font-size: 3em;
+  font-weight: 900;
+}
+.p2 {
+  padding-right: 10px;
+  margin-right: 0%;
+  font-size: 1em;
+}
+.p3 {
+  text-align: left;
+  font-size: 2.5em;
+  font-weight: 800;
+}
+.p4 {
+  font-size: 1em;
+  text-align: left;
+  border-color: #2b2929;
+  border-bottom: dotted;
+}
+.p5 {
+  font-size: 1em;
+  text-align: left;
+  border-color: #2b2929;
+  border-bottom: dotted;
+}
+.p6 {
+  font-size: 1em;
+  text-align: left;
+  border-color: #2b2929;
+  border-bottom: dotted;
+}
+.p7 {
+  font-size: 1em;
+  text-align: left;
+  border-color: #2b2929;
+  border-bottom: dotted;
+}
+.p8 {
+  font-size: 1em;
+  text-align: left;
+  border-color: #2b2929;
+  border-bottom: dotted;
+}
+.section-4 {
+  margin: 0%;
+  padding: 40px;
+  background-color: rgb(255, 255, 255);
+}
+.section4-div {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 4em;
+  color: #83bd40;
+  font-weight: 900;
+}
+.section4-div2 {
+  display: inline-block;
+  filter: grayscale(100%);
+  align-items: center;
+}
+.section-5 {
+  display: inline-flex;
+  margin: 0%;
+  justify-content: center;
+  align-items: center;
+}
+.section5-div1 {
+  display: flexbox;
+  background-color: #83bd40;
+  color: white;
+  font-size: x-large;
+  padding-right: 3.5em;
+  padding-left: 3em;
+  padding-bottom: 1em;
+  margin: 0%;
+  align-content: center;
+}
+.section5-div2 {
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+  font-size: 4em;
+}
+.footer {
+  padding: 15px;
+  text-align: center;
+  font-size: larger;
+  color: white;
+  background-color: black;
+}

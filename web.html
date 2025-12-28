@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>EdgeLedger</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      /* Navbar */
+      nav {
+        background: black;
+        padding: 15px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin-right: 15px;
+        font-weight: bold;
+      }
+
+      /* Home Section */
+      #home {
+        height: 70vh;
+        background: url("https://images.unsplash.com/photo-1507679799987-c73779587ccf")
+          no-repeat center;
+        background-size: cover;
+        color: red;
+        text-align: center;
+        padding-top: 120px;
+      }
+      nav a{
+        margin-right: 10px;
+      }
+
+      /*  Section Style */
+      section {
+        color: black;
+        text-align: center;
+        padding: 20px;
+      }
+
+      h2 {
+        margin-bottom: 10px;
+      }
+      /* Our Help Partner Section */
+      h2 {
+        text-align: center;
+      }
+      .center-img {
+        display: block;
+        margin: 0 auto;
+      }
+      /Form Section/
+      p{
+        text-align: center;
+        height: 200px;
+      }
+      .contact-form div {
+  margin-bottom: 10px;
+      }
+      input, textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  margin-bottom: 10px;
+      }
+      textarea {
+  height: 150px;
+      }
+      button{
+        padding: 10px 20px;
+        background: black;
+        color: white;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#what">What</a>
+      <a href="#who">Who</a>
+      <a href="#contact us">Contact Us</a>
+    </nav>
+
+    <!-- Home -->
+    <div id="home">
+      <h1>EdgeLedger</h1>
+      <p>Simple HTML and CSS Website</p>
+    </div>
+
+    <!-- What Section -->
+    <section id="what">
+      <h2>What We Do</h2>
+      <p>We help people with web design and coding.</p>
+    </section>
+
+    <!-- Who Section -->
+    <section id="who">
+      <h2>Who We Are</h2>
+      <p>We are a simple team learning basic HTML and CSS.</p>
+    </section>
+
+    <!-- Our Help Partner Section -->
+
+    <section id="our help partners">
+      <h2>Our Help Partners</h2>
+      <img
+        src="https://img.freepik.com/premium-vector/partnership-sign-handshake-partnership-cooperation-teamwork-partnership-business-logo-design_986485-313.jpg"
+        class="center-img"
+      />
+    </section>
+    <!--Form Section-->
+    <section id="contact us">
+        <form>
+          <h2>Contact Us</h2>
+          <p>please use form to contact us</p>
+            <label for="name">Name</label><br />
+            <input type="text" id="name" placeholder="Enter Your Name" />
+          
+          <div>
+            <label for="email">Email</label><br />
+            <input type="text" id="text" placeholder="Enter Your Email" />
+          </div>
+          <div>
+            <lable for="phone number">Phone Number</lable><br />
+            <input
+              type="number"
+              id="phone number"
+              placeholder="Enter Your Phone Number"
+            />
+          </div>
+          <div>
+            <label>Message</label><br />
+            <textarea rows="10" cols="20" id="message"></textarea>
+          </div>
+          <button style="height: 20px;" width="20px" line-length="50px" type="submit">Submit</button>
+        </form>
+      </div> 
+    </section>
+  </body>
+</html>
